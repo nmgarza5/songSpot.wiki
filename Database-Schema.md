@@ -1,0 +1,1 @@
+![](file:///C:/Users/nmgar/OneDrive/Pictures/SongSpot/Database-Schema-dbdiagram.pdf)
