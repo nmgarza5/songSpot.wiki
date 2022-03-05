@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/90273783/156857790-53617c30-f23b-413e-b6be-0ca3ff6096ba.png)
+![SongSpot](https://user-images.githubusercontent.com/90273783/156857957-add718bc-985e-49bd-83d7-cacf19691948.png)
