@@ -5,3 +5,8 @@
 |-------------|-------------|--------|
 | id| integer| not null, primary key |
 | username| varchar| not null|
+| email| varchar| not null|
+| hashPassword| varchar| not null|
+| profilePicture| text| not null|
+| createdAt| timestamp| not null|
+| updatedAt| timestamp| not null|
