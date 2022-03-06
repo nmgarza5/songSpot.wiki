@@ -25,10 +25,6 @@
 - Logged in users can edit a comment they posted on a song.
 - Logged in users can remove a comment from a song.
 - Logged in or logged out users can view the comments a song has.
-- Logged in users can add a comment to a playlist.
-- Logged in users can edit a comment they posted on a playlist.
-- Logged in users can remove a comment from a playlist.
-- Logged in or logged out users can view the comments a playlist has.
 ## 6. Profile Pages
 - Logged in users have a profile page.
 - Logged in users can edit their profile picture, bio, and profile background.
