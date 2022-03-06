@@ -5,7 +5,7 @@
 ## 2. Hosting on Heroku
 ## 3. Songs
 - Logged in users can upload their own songs.
-- Logged in users can edit song names and description.
+- Logged in users can edit the name of songs they have uploaded.
 - Logged in users can remove songs they have uploaded.
 - Logged in or logged out users can view all songs that are uploaded to the website.
 ## 4. Playlists
@@ -34,3 +34,5 @@
 - Logged in or logged out users can search for songs, artists, playlists, or genres
 ## 7. Continuous Play
 - Logged in or logged out users can listen to a song continuously as they browse the site.
+## 8. Wave Form
+- Wave Forms for all songs are displayed
