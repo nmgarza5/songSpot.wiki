@@ -4,7 +4,6 @@
 - Users can't use certain features without logging in.
 ## 2. Hosting on Heroku
 ## 3. Songs
-- Logged in users can upload songs.
 - Logged in users can edit song names and description.
 - Logged in users can remove songs they have uploaded.
 - Logged in or logged out users can view all songs that are uploaded to the website.
@@ -38,4 +37,3 @@
 - Logged in or logged out users can search for songs, artists, playlists, or genres
 ## 7. Continuous Play
 - Logged in or logged out users can listen to a song continuously as they browse the site.
-## 8. AWS Upload
