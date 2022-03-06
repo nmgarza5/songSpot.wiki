@@ -23,6 +23,7 @@
 | audioUrl| text| not null|
 | createdAt| timestamp| not null|
 | updatedAt| timestamp| not null|
+- a song can have either a userId or an artistsId
 
 # Playlists
 | column name | data type   | details|
