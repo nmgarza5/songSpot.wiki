@@ -31,7 +31,7 @@
 - Profile page displays the user's top liked songs and playlists.
 - Logged in users can view other users profile pages
 ## 6. Search 
-- Logged in or logged out users can search for songs, artists, playlists, or genres
+- Logged in or logged out users can search for songs, playlists, or genres
 ## 7. Continuous Play
 - Logged in or logged out users can listen to a song continuously as they browse the site.
 ## 8. Wave Form
