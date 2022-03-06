@@ -25,11 +25,6 @@
 - Logged in users can edit a comment they posted on a song.
 - Logged in users can remove a comment from a song.
 - Logged in or logged out users can view the comments a song has.
-## 6. Profile Pages
-- Logged in users have a profile page.
-- Logged in users can edit their profile picture, bio, and profile background.
-- Profile page displays the user's top liked songs and playlists.
-- Logged in users can view other users profile pages
 ## 6. Search 
 - Logged in or logged out users can search for songs, playlists, or genres
 ## 7. Continuous Play
