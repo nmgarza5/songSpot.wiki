@@ -15,9 +15,9 @@
 | column name | data type   | details|
 |-------------|-------------|--------|
 | id| integer| not null, primary key |
-| title| varchar| not null|
 | userId| integer| not null, foreign key |
 | genreId| integer| not null, foreign key |
+| title| varchar| not null|
 | imageUrl| text| not null|
 | audioUrl| text| not null|
 | createdAt| timestamp| not null|
