@@ -3,4 +3,14 @@
 # Users
 | column name | data type   | details               |
 | ----------- | ----------- | --------------------- |
+| username    | varchar     | not null,  |
+| ----------- | ----------- | --------------------- |
+| id          | integer     | not null, primary key |
+| ----------- | ----------- | --------------------- |
+| id          | integer     | not null, primary key |
+| ----------- | ----------- | --------------------- |
+| id          | integer     | not null, primary key |
+| ----------- | ----------- | --------------------- |
+| id          | integer     | not null, primary key |
+| ----------- | ----------- | --------------------- |
 | id          | integer     | not null, primary key |
