@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/90273783/156940915-02041095-5096-494c-9fde-8c694f948cb9.png)
+![image](https://user-images.githubusercontent.com/90273783/156941428-86e944b0-d1f9-4790-bbfa-7b8e903a43b8.png)
 
 # Users
 | column name | data type   | details|
