@@ -10,7 +10,7 @@
 - Logged in or logged out users can view all songs that are uploaded to the website.
 ## 4. Playlists
 - Logged in users can create playlists
-- Logged in users can edit playlist names and description.
+- Logged in users can edit playlist names.
 - Logged in users can add/remove songs from a playlist.
 - Logged in or logged out users can view all playlists that are uploaded to the website.
 ## 5. Likes
