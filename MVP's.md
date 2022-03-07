@@ -26,7 +26,7 @@
 - Logged in users can remove a comment from a song.
 - Logged in or logged out users can view the comments a song has.
 ## 6. Search 
-- Logged in or logged out users can search for songs, playlists, or genres
+- Logged in or logged out users can search by songs, playlists, genres
 ## 7. Continuous Play
 - Logged in or logged out users can listen to a song continuously as they browse the site.
 ## 8. Wave Form
