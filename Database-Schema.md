@@ -48,6 +48,6 @@
 | column name | data type   | details|
 |-------------|-------------|--------|
 | id| integer| not null, primary key |
-| title| varchar| not null|
+| name| varchar| not null|
 | createdAt| timestamp| not null|
 | updatedAt| timestamp| not null|
