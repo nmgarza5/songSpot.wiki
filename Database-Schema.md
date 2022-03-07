@@ -27,7 +27,7 @@
 | column name | data type   | details|
 |-------------|-------------|--------|
 | id| integer| not null, primary key |
-| title| varchar| not null|
+| name| varchar| not null|
 | userId| integer| not null, foreign key |
 | songId| integer| not null, foreign key |
 | createdAt| timestamp| not null|
