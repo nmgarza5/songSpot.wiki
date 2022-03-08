@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/90273783/156941428-86e944b0-d1f9-4790-bbfa-7b8e903a43b8.png)
+![image](https://user-images.githubusercontent.com/90273783/157274776-9401a091-8528-46b1-bc53-607667d51a7c.png)
 
 # Users
 | column name | data type   | details|
@@ -16,7 +16,7 @@
 |-------------|-------------|--------|
 | id| integer| not null, primary key |
 | userId| integer| not null, foreign key |
-| genreId| integer| not null, foreign key |
+| genre| varchar| not null |
 | title| varchar| not null|
 | imageUrl| text| not null|
 | audioUrl| text| not null|
@@ -43,11 +43,3 @@
 | createdAt| timestamp| not null|
 | updatedAt| timestamp| not null|
 
-
-# Genres
-| column name | data type   | details|
-|-------------|-------------|--------|
-| id| integer| not null, primary key |
-| name| varchar| not null|
-| createdAt| timestamp| not null|
-| updatedAt| timestamp| not null|
