@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/90273783/157274776-9401a091-8528-46b1-bc53-607667d51a7c.png)
+![image](https://user-images.githubusercontent.com/90273783/157757606-e7d51909-a491-44ec-b38f-26c52c27cfbe.png)
 
 # Users
 | column name | data type   | details|
@@ -29,6 +29,14 @@
 | id| integer| not null, primary key |
 | name| varchar| not null|
 | userId| integer| not null, foreign key |
+| createdAt| timestamp| not null|
+| updatedAt| timestamp| not null|
+
+# JoinSP
+| column name | data type   | details|
+|-------------|-------------|--------|
+| id| integer| not null, primary key |
+| playlistId| integer| not null, foreign key |
 | songId| integer| not null, foreign key |
 | createdAt| timestamp| not null|
 | updatedAt| timestamp| not null|
