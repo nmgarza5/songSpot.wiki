@@ -1,56 +1,40 @@
 # Users 
 #### CREATE: 
 - As a new user:
-  * I would like to be able to to sign up as either a standard user or a business user
-  * Standard user: Can navigate the site and start conversating about beer with other users
-  * Business user: Can do everything a standard user can do as well as have access to the Brewhub
+  * I would like to be able to to sign up 
 
 #### READ: 
 - As any user:
     * I want to be able to see all other standard users.
- 
-- As a business owner:
-    * I would like special access to the BrewHub where other business users can conversate and discuss 
-      business tips and strategies well
 
 #### UPDATE: 
 - As any user: 
     * I can update my account and profile information 
 
 
-# Breweries 
+# Songs
 #### CREATE: 
-- As a logged in business user:
-    * I want to be able to create a brewery from which I can post new beers
-    * I expect to be taken to the create new brewery form after signing up for FullyTappd
-    * I expect to find a button on the BrewHub page to create another brewery should I choose to do so
+- As a logged in user:
+    * I want to be able to create or upload a song to the SongSpot platform
+    * I expect to the new song modal form to appear after clicking on the upload link located in the navbar
 
 
 #### READ: 
-- As a logged in business user:
-    * I want to be able to see my brewery page
-    * I expect to see the latest activity from other users that have interacted with my brewery and its 
-      beers.
-    * I expect to see some basic business analytics in terms of beers created, trending beers, beer 
-        types, and devoted followers.
-- As a logged out or logged in user of any kind:
-    * I want to be able to see any brewery's specific profile page
+- As a logged out or logged in user:
+    * I want to be able to see any song's specific details page
+
 
 #### UPDATE: 
-- As a logged in business user:
-  * I expect there to be an edit button on the BrewHub page 
-  * I expect to form modal to appear that pre-populates with the previous brewery's info.
-  * After making the appropriate changes and hitting submit, the brewery's info will be updated
+- As a logged in user:
+    * I want to be able to edit the song details if I created that specific song
+    * I expect to see an 'edit song' button allowing the song edit modal form to appear that pre-populates with the song's info
+    * After making the appropriate changes and hitting submit, the song's info will be updated
 
 #### DELETE
-- As a logged in business user:
-  * I want to be able to delete any of the breweries I have created
-  * I expect there to be a delete button to delete the brewery and its information when on the BrewHub 
-       page.
-  * Upon clicking the delete button, I expect a delete modal to appear to ensure the user wants to 
-       delete the brewery. 
-  * Upon clicking the "Yes, I'm sure" button, the brewery and all of its related information will be 
-       deleted.
+- As a logged in user:
+  * I want to be able to delete any of the songs I have created
+  * I expect there to be a delete button to delete the song and its information when on it's respective page
+  * Upon clicking the delete button, I expect all of its related information to be deleted.
 
 # Beer 
 #### CREATE
