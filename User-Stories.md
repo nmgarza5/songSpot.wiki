@@ -69,13 +69,17 @@
 
 # Likes
 #### CREATE
-- As a logged in user of any kind:
-  * I want to be able to create a like for a beer or brewery
+- As a logged in user:
+  * I want to be able to create a like for a song or playlist
+  * I expect to find a green unfilled heart when viewing a single song or playlists page. On the playlists page, I expect to see the heart button next to each single song as well.
+  * Upon clicking on the heart, I expect the like to be created and the heart to turn a solid green color.
 
 #### READ
-- As a logged in user of any kind:
-  * I want to be able to read any list of favorites and see other users lists of favorites
+- As a logged in user:
+  * I want to be able to read my list of liked songs/playlists on my profile page and see other users lists of likes on their profile pages
 
 #### DELETE
 - As a logged in user of any kind:
-  * I want to be able to delete a like for a beer or brewery
+  * I want to be able to delete a like for a song or playlist
+  * I expect to find a solid green heart when viewing a single song or playlists page. On the playlists page, I expect to see the heart button next to each single song as well.
+  * Upon clicking on the heart, I expect the like to be removed and the solid green heart to be filled white with a green border.
