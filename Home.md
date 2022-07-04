@@ -2,7 +2,7 @@
 
 SongSpot is based on SoundCloud and allows users to share, listen to, and like their favorite music and tracks. 
 
-## [MVP Feature List](https://github.com/nmgarza5/fully_tappd/wiki/MVP-Feature-List)
+## [MVP Feature List](https://github.com/nmgarza5/songSpot/wiki/MVP's)
 * The MVP Feature List will show a list a features required for a minimum viable product (MVP).
 
 ## [User Stories](https://github.com/nmgarza5/fully_tappd/wiki/User-Stories)
