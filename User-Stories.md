@@ -5,7 +5,7 @@
 
 #### READ: 
 - As any user:
-    * I want to be able to see all other standard users.
+    * I want to be able to see all other users profile pages to see the music they have posted, put into a playlist, or liked.
 
 #### UPDATE: 
 - As any user: 
