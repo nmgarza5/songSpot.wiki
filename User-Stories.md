@@ -79,7 +79,7 @@
   * I want to be able to read my list of liked songs/playlists on my profile page and see other users lists of likes on their profile pages
 
 #### DELETE
-- As a logged in user of any kind:
+- As a logged in user:
   * I want to be able to delete a like for a song or playlist
   * I expect to find a solid green heart when viewing a single song or playlists page. On the playlists page, I expect to see the heart button next to each single song as well.
   * Upon clicking on the heart, I expect the like to be removed and the solid green heart to be filled white with a green border.
