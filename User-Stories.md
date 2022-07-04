@@ -22,6 +22,7 @@
 #### READ: 
 - As a logged out or logged in user:
     * I want to be able to see any song's specific details page
+    * I expect to see the artist, genre, number of likes, and an audio player bar allowing me to listen to the track
 
 
 #### UPDATE: 
@@ -36,55 +37,35 @@
   * I expect there to be a delete button to delete the song and its information when on it's respective page
   * Upon clicking the delete button, I expect all of its related information to be deleted.
 
-# Beer 
+# Playlists
 #### CREATE
-- As a logged in business user:
-  * I want to be able to create a new beer to serve at a brewery or at a vendor location
-  * I expect to be taken to the create beer form after creating a new brewery
-  * I expect a new beer button to appear on the business analytics page 
-  * After clicking the new beer button, I expect a modal form to appear allowing me to create another beer
+- As a logged in user:
+  * I want to be able to create a new playlist from which I can add/remove songs
+  * I expect a 'new playlist' button to appear when on the playlists page
+  * After clicking the new playlist button, I expect a modal form to appear allowing me to choose a name and create the playlist
 
 #### READ
-- As a logged in business user:
-  * I want to be able to see the individual pages for my beers
-  * I expect to see the latest activity from other users that have interacted with my beers.
-  * I expect to see some basic business analytics in terms of beers created, trending beers, beer types, 
-    and devoted followers.
-- As a logged out or logged in user of any kind:
-  * I want to be able to see any beer's specific page
+- As a logged in or logged out user:
+  * I want to be able to see the individual pages for all playlists
+  * I expect to see the name of the playlist, the creator and an audio player bar allowing me to listen to the tracks on the playlist
+  * I expect to see all of the tracks in the playlists located below the audio player with song details and user action buttons
 
 #### UPDATE
-- When I am logged in as the owner of a beer:
-  * I want to edit any of the beer's I own by clicking an edit button located on the business analytics 
-    page.
-  * I expect to form modal to appear that pre-populates with the previous beer's info.
-  * After making the appropriate changes and hitting submit, the beer's info will be updated
+- When I am logged in as the owner of a playlist:
+  * I want to edit the name of the playlist
+    * I expect to see an 'edit playlist' button allowing the playlist edit modal form to appear that pre-populates with the playlist's name
+    * After making the appropriate changes and hitting submit, the playlist's name will be updated
+  * I want to be able to add and remove songs from the playlist
+    * When viewing a single song's page or another playlist, I expect to see an plus sign button.
+    * Upon clicking, a dropdown menu will appear with the logged in user's created playlists. Selecting one will add the song to the playlist
+    * When viewing the playlist's page, all songs will have a garbage can button.
+    * Upon clicking, the song will be removed from the playlist
 
 #### DELETE
-- When I am logged in as the owner of a beer:
-  * I want to be able to delete any of the beers I have created
-  * I expect there to be a delete button to delete the beer and its information when on the business 
-    analytics page.
-  * Upon clicking the delete button, I expect a delete modal to appear to ensure the user wants to delete 
-    the beer. 
-  * Upon clicking the "Yes, I'm sure" button, the beer and all of its related information will be deleted.
-
-# Check-ins / Reviews
-#### CREATE
-- As a logged in user of any kind:
-  * I want to be able to create a new check-in/review for a beer that I enjoyed at a specific location
-
-#### READ
-- As a logged in user of any kind:
-  * I want to be able to view all check-in/reviews for a beers at various pages throughout the site
-
-#### UPDATE
-- As a logged in user of any kind:
-  * I want to be able to update the details for a check-in/review that I posted
-
-#### DELETE
-- As a logged in user of any kind:
-  * I want to be able to delete the details for a check-in/review that I posted
+- When I am logged in as the owner of a playlist:
+  * I want to be able to delete any of the playlists I have created
+  * I expect there to be a delete button to delete the playlist on the specific playlist's page 
+  * Upon clicking the delete button, I expect the playlist to be deleted and all songs to be removed from it
 
 # Likes
 #### CREATE
